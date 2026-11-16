@@ -256,6 +256,43 @@ export const apps: AppDetail[] = [
       ],
     },
   },
+  {
+    id: "lifeii",
+    slug: "lifeii",
+    name: "Lifeii - 人生をひとつの記録に",
+    tagline: "人生の出来事を、年表と履歴書の二つの形で振り返る",
+    description:
+      "人生の出来事を記録し、ひと続きのタイムライン「人生年表」と、年月・カテゴリで一覧化した「人生履歴書」の二つの形式で振り返れる記録アプリです。すべてのデータは端末内にのみ保存され、外部には送信されません。",
+    iconUrl: "/app-icons/lifeii.webp",
+    status: "開発中",
+    version: "1.0.0",
+    screenshots: [],
+    features: [
+      "出来事の記録（タイトル・日付・カテゴリ・写真・メモ）",
+      "人生年表（タイムライン表示）と人生履歴書（一覧表示）の切替",
+      "年齢・経過年数・記念日の表示",
+      "検索・フィルター・年代ジャンプ",
+      "出来事の画像化による共有",
+      "全データを端末内にローカル保存（外部送信なし）",
+    ],
+    technologies: ["React Native", "TypeScript", "Expo"],
+    downloadUrl: "",
+    legal: {
+      languages: [{ code: "ja", label: "日本語" }],
+      docs: [
+        {
+          id: "privacy",
+          filename: "privacy-policy.md",
+          label: "プライバシーポリシー",
+        },
+        {
+          id: "terms",
+          filename: "terms-of-service.md",
+          label: "利用規約",
+        },
+      ],
+    },
+  },
 ];
 
 export const getAppBySlug = (slug: string): AppDetail | null =>
