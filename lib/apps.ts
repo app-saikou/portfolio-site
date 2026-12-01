@@ -262,10 +262,10 @@ export const apps: AppDetail[] = [
     name: "Lifeii - 人生をひとつの記録に",
     tagline: "人生の出来事を、年表と履歴書の二つの形で振り返る",
     description:
-      "人生の出来事を記録し、ひと続きのタイムライン「人生年表」と、年月・カテゴリで一覧化した「人生履歴書」の二つの形式で振り返れる記録アプリです。すべてのデータは端末内にのみ保存され、外部には送信されません。",
+      "人生の出来事を記録し、ひと続きのタイムライン「人生年表」と、年月・カテゴリで一覧化した「人生履歴書」の二つの形式で振り返れる記録アプリです。記録内容は端末内にのみ保存され、Lifeii Proという有料プランも提供しています。",
     iconUrl: "/app-icons/lifeii.webp",
     status: "開発中",
-    version: "1.0.0",
+    version: "1.1.0",
     screenshots: [],
     features: [
       "出来事の記録（タイトル・日付・カテゴリ・写真・メモ）",
@@ -273,7 +273,7 @@ export const apps: AppDetail[] = [
       "年齢・経過年数・記念日の表示",
       "検索・フィルター・年代ジャンプ",
       "出来事の画像化による共有",
-      "全データを端末内にローカル保存（外部送信なし）",
+      "記録データは端末内にのみ保存（Lifeii Pro: カスタムカテゴリ・動画書き出し・履歴書PDF出力）",
     ],
     technologies: ["React Native", "TypeScript", "Expo"],
     downloadUrl: "",
@@ -289,6 +289,11 @@ export const apps: AppDetail[] = [
           id: "terms",
           filename: "terms-of-service.md",
           label: "利用規約",
+        },
+        {
+          id: "tokusho",
+          filename: "specified-commercial-transaction.md",
+          label: "特定商取引法に基づく表示",
         },
       ],
     },
